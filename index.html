@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introduction to AI | Interactive Educational Portal</title>
+    <meta name="description" content="An interactive portal and syllabus homepage for the Introduction to AI repository. Explore machine learning algorithms, tokenization, and real-world AI applications.">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- Ambient Glowing Background Blobs -->
+    <div class="bg-glow-container">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="glow-orb orb-3"></div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header>
+        <div class="logo-container">
+            <img src="images/logo.png" alt="Intro to AI Logo" class="logo-img" onerror="this.style.display='none'">
+            <span>Intro to AI</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#showcase">AI in Action</a></li>
+                <li><a href="#llm">LLM Sandbox</a></li>
+                <li><a href="#ml">ML Playground</a></li>
+                <li><a href="#syllabus">Syllabus</a></li>
+            </ul>
+        </nav>
+        <a href="https://github.com/anangel5dmark-pixel/IntroductiontoAI.git" target="_blank" class="git-btn" id="github-link">
+            <svg height="18" width="18" viewBox="0 0 16 16" fill="currentColor" style="display:inline-block; vertical-align:text-bottom;">
+                <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"></path>
+            </svg>
+            <span>GitHub</span>
+        </a>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="about">
+        <canvas id="hero-canvas" class="hero-canvas"></canvas>
+        <div class="hero-content">
+            <span class="section-tag">Interactive Learning</span>
+            <h1 class="hero-title">Introduction to<br>Artificial Intelligence</h1>
+            <p class="hero-subtitle">Explore the core paradigms of machine learning, deep neural nets, and large language models through real-time browser simulations and real-world examples.</p>
+            <div class="hero-buttons">
+                <a href="#showcase" class="btn btn-primary">Start Exploring</a>
+                <a href="#ml" class="btn btn-secondary">Run ML Playground</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI in Everyday Apps Section -->
+    <section id="showcase" class="reveal">
+        <div class="section-title-wrap">
+            <span class="section-tag">AI in the Wild</span>
+            <h2 class="section-title">Everyday AI Implementations</h2>
+            <p class="section-desc">AI isn't just theoretical; it powers the core systems of the world's most popular platforms. Click a service below to simulate its core AI logic.</p>
+        </div>
+
+        <div class="showcase-grid">
+            <!-- App cards generated dynamically by app.js -->
+        </div>
+
+        <div class="detail-panel">
+            <!-- App detail content populated dynamically by app.js -->
+        </div>
+    </section>
+
+    <!-- LLM & Tokenizer Section -->
+    <section id="llm" class="reveal">
+        <div class="section-title-wrap">
+            <span class="section-tag">Generative AI</span>
+            <h2 class="section-title">LLM Sandbox & Tokenizer</h2>
+            <p class="section-desc">Large Language Models read, represent, and predict text. Compare response profiles between different models and watch how text is converted into colored token blocks.</p>
+        </div>
+
+        <div class="llm-container">
+            <!-- Chat Simulator -->
+            <div class="llm-chatbox">
+                <div class="llm-selector">
+                    <div class="llm-tab active" data-llm="chatgpt">
+                        <img src="images/ChatGPT-Logo.png" alt="ChatGPT" onerror="this.style.display='none'">
+                        <span>GPT-4o</span>
+                    </div>
+                    <div class="llm-tab" data-llm="gemini">
+                        <img src="images/Google_Gemini_logo.svg.png" alt="Gemini" onerror="this.style.display='none'">
+                        <span>Gemini Pro</span>
+                    </div>
+                    <div class="llm-tab" data-llm="claude">
+                        <img src="images/icons8-클로드-48.png" alt="Claude" onerror="this.style.display='none'">
+                        <span>Claude Sonnet</span>
+                    </div>
+                </div>
+                <div class="chat-history">
+                    <!-- Dynamic chats -->
+                </div>
+                <div class="chat-input-area">
+                    <input type="text" class="chat-input" placeholder="Ask about neural networks or recommendation algorithms...">
+                    <button class="chat-send">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="22" y1="2" x2="11" y2="13"></line>
+                            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Tokenizer Live View -->
+            <div class="tokenizer-card">
+                <h3 class="tokenizer-title">BPE Tokenizer Simulation</h3>
+                <p class="tokenizer-desc">Type below to see text split into sub-word tokens. Different colors represent distinct tokens, showing how text appears to neural networks.</p>
+                <textarea class="tokenizer-textarea" placeholder="Type text here to visualize tokenization in real time. E.g., 'Antigravity AI is fantastic!'"></textarea>
+                <div class="token-output-container" id="tokenizer-output">
+                    <!-- Colored token blocks -->
+                </div>
+                <div class="token-stats">
+                    <span>Characters: <strong id="token-chars" style="color: var(--accent-cyan)">0</strong></span>
+                    <span>Estimated Tokens: <strong id="token-count" style="color: var(--accent-purple)">0</strong></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ML Playground (k-NN visualizer) -->
+    <section id="ml" class="reveal">
+        <div class="section-title-wrap">
+            <span class="section-tag">Machine Learning</span>
+            <h2 class="section-title">k-Nearest Neighbors (k-NN) Playground</h2>
+            <p class="section-desc">Interactive classification boundaries. Plot coordinates on the grid (Class A vs Class B) and see the decision space redraw in real-time as you tweak neighbors and distance metrics.</p>
+        </div>
+
+        <div class="ml-container">
+            <!-- Canvas Panel -->
+            <div class="canvas-panel">
+                <div class="canvas-header">
+                    <div class="canvas-title-group">
+                        <h3>Interactive Classifier</h3>
+                        <p>Click inside the boundary container to plot coordinates</p>
+                    </div>
+                    <div class="canvas-controls">
+                        <button class="btn btn-secondary" id="knn-clear" style="padding: 0.4rem 1rem; font-size: 0.85rem;">Clear Data</button>
+                        <button class="btn btn-secondary" id="knn-reset" style="padding: 0.4rem 1rem; font-size: 0.85rem;">Reset Default</button>
+                    </div>
+                </div>
+                <div class="canvas-container">
+                    <canvas id="knn-canvas"></canvas>
+                </div>
+            </div>
+
+            <!-- ML Control Sidebar -->
+            <div class="ml-sidebar">
+                <h3 class="sidebar-title">Model Settings</h3>
+                
+                <!-- Class Selection -->
+                <div class="class-picker">
+                    <span class="picker-label">Active Class to Plot</span>
+                    <div class="picker-buttons">
+                        <button class="picker-btn red active" id="knn-class-red">
+                            <span class="dot-indicator"></span>
+                            <span>Class A (Red)</span>
+                        </button>
+                        <button class="picker-btn blue" id="knn-class-blue">
+                            <span class="dot-indicator"></span>
+                            <span>Class B (Blue)</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Parameters -->
+                <div class="params-group">
+                    <div class="sim-slider-label">
+                        <span>Neighbors (k-value)</span>
+                        <span id="knn-k-label" style="color: var(--accent-cyan); font-weight: bold;">3</span>
+                    </div>
+                    <input type="range" class="sim-slider" id="knn-k-value" min="1" max="15" step="2" value="3">
+                </div>
+
+                <div class="params-group">
+                    <span class="picker-label">Distance Metric</span>
+                    <select id="knn-metric" class="chat-input" style="background: var(--bg-tertiary); padding: 0.6rem 0.8rem; cursor: pointer;">
+                        <option value="euclidean">Euclidean Distance</option>
+                        <option value="manhattan">Manhattan Distance</option>
+                    </select>
+                </div>
+
+                <!-- Live stats -->
+                <div class="ml-stats">
+                    <div class="ml-stat-row">
+                        <span class="ml-stat-label">Total Points</span>
+                        <span class="ml-stat-value" id="stat-points-count">0</span>
+                    </div>
+                    <div class="ml-stat-row">
+                        <span class="ml-stat-label">Selected Class</span>
+                        <span class="ml-stat-value" id="stat-current-class" style="color: var(--accent-pink);">Class A (Red)</span>
+                    </div>
+                    <div class="ml-stat-row">
+                        <span class="ml-stat-label">Algorithm</span>
+                        <span class="ml-stat-value" style="color: var(--accent-cyan);">K-Nearest Neighbors</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Syllabus accordion Section -->
+    <section id="syllabus" class="reveal">
+        <div class="section-title-wrap">
+            <span class="section-tag">Curriculum</span>
+            <h2 class="section-title">Course Syllabus</h2>
+            <p class="section-desc">A comprehensive roadmap of repository lectures, coding files, and academic modules covering fundamental artificial intelligence paradigms.</p>
+        </div>
+
+        <div class="syllabus-container">
+            <!-- Chapter 1 -->
+            <div class="syllabus-item active">
+                <button class="syllabus-trigger" onclick="toggleAccordion(this)">
+                    <div class="syllabus-trigger-left">
+                        <span class="chapter-number">CH 1</span>
+                        <span>Introduction & History of AI</span>
+                    </div>
+                    <svg class="syllabus-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                </button>
+                <div class="syllabus-content">
+                    <div class="syllabus-inner">
+                        <p class="syllabus-desc">Explore the origins of AI, from Turing's test and symbolic logic to the golden years, AI winters, and the modern connectionist revolution.</p>
+                        <ul class="syllabus-topics">
+                            <li class="syllabus-topic-item">Turing Machines & Intelligence</li>
+                            <li class="syllabus-topic-item">Symbolic vs Connectionist AI</li>
+                            <li class="syllabus-topic-item">Rational Agents Paradigm</li>
+                            <li class="syllabus-topic-item">Ethics and Future of Superintelligence</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Chapter 2 -->
+            <div class="syllabus-item">
+                <button class="syllabus-trigger" onclick="toggleAccordion(this)">
+                    <div class="syllabus-trigger-left">
+                        <span class="chapter-number">CH 2</span>
+                        <span>Classical Machine Learning</span>
+                    </div>
+                    <svg class="syllabus-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                </button>
+                <div class="syllabus-content">
+                    <div class="syllabus-inner">
+                        <p class="syllabus-desc">Understand algorithms that learn directly from data tables. Covering supervised classification, regression models, and unsupervised clustering paradigms.</p>
+                        <ul class="syllabus-topics">
+                            <li class="syllabus-topic-item">Linear & Logistic Regression</li>
+                            <li class="syllabus-topic-item">K-Nearest Neighbors (k-NN) classification</li>
+                            <li class="syllabus-topic-item">Decision Trees & Random Forests</li>
+                            <li class="syllabus-topic-item">Unsupervised clustering (K-Means)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Chapter 3 -->
+            <div class="syllabus-item">
+                <button class="syllabus-trigger" onclick="toggleAccordion(this)">
+                    <div class="syllabus-trigger-left">
+                        <span class="chapter-number">CH 3</span>
+                        <span>Deep Learning Foundations</span>
+                    </div>
+                    <svg class="syllabus-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                </button>
+                <div class="syllabus-content">
+                    <div class="syllabus-inner">
+                        <p class="syllabus-desc">Step inside Neural Networks. Backpropagation formulas, activation functions, and gradient descent optimizations that drive deep learning.</p>
+                        <ul class="syllabus-topics">
+                            <li class="syllabus-topic-item">Artificial Perceptrons & Multi-Layer Perceptrons</li>
+                            <li class="syllabus-topic-item">Activation Functions (ReLU, Sigmoid, Softmax)</li>
+                            <li class="syllabus-topic-item">Loss Functions & Backpropagation math</li>
+                            <li class="syllabus-topic-item">Convolutional Neural Networks (CNNs) for Vision</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Chapter 4 -->
+            <div class="syllabus-item">
+                <button class="syllabus-trigger" onclick="toggleAccordion(this)">
+                    <div class="syllabus-trigger-left">
+                        <span class="chapter-number">CH 4</span>
+                        <span>Large Language Models & Transformers</span>
+                    </div>
+                    <svg class="syllabus-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                </button>
+                <div class="syllabus-content">
+                    <div class="syllabus-inner">
+                        <p class="syllabus-desc">The modern standard for NLP. Explore Self-Attention mechanisms, Encoder-Decoder architectures, token embedding mapping, and RLHF fine-tuning.</p>
+                        <ul class="syllabus-topics">
+                            <li class="syllabus-topic-item">Self-Attention & Transformer Architecture</li>
+                            <li class="syllabus-topic-item">Byte-Pair Encoding (BPE) Tokenization</li>
+                            <li class="syllabus-topic-item">Prompt Engineering & RAG Systems</li>
+                            <li class="syllabus-topic-item">Reinforcement Learning from Human Feedback (RLHF)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Chapter 5 -->
+            <div class="syllabus-item">
+                <button class="syllabus-trigger" onclick="toggleAccordion(this)">
+                    <div class="syllabus-trigger-left">
+                        <span class="chapter-number">CH 5</span>
+                        <span>AI Recommendation & Big Data Systems</span>
+                    </div>
+                    <svg class="syllabus-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                </button>
+                <div class="syllabus-content">
+                    <div class="syllabus-inner">
+                        <p class="syllabus-desc">Deep dive into massive personalization engines that connect billions of users with content, products, and services daily.</p>
+                        <ul class="syllabus-topics">
+                            <li class="syllabus-topic-item">Matrix Factorization & Collaborative Filtering</li>
+                            <li class="syllabus-topic-item">Neural Recommendation Models</li>
+                            <li class="syllabus-topic-item">Vector Databases & Indexing</li>
+                            <li class="syllabus-topic-item">Evaluation Metrics (Recall@K, NDCG)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-logo">
+            <span>Introduction to AI</span>
+        </div>
+        <ul class="footer-nav">
+            <li><a href="#about">About</a></li>
+            <li><a href="#showcase">AI in Action</a></li>
+            <li><a href="#llm">LLM Sandbox</a></li>
+            <li><a href="#ml">ML Playground</a></li>
+            <li><a href="#syllabus">Syllabus</a></li>
+        </ul>
+        <p class="footer-copy">&copy; 2026 Graduate School of Artificial Intelligence. All Rights Reserved.</p>
+        <p class="footer-git-info">Repository source and notebooks available on <a href="https://github.com/anangel5dmark-pixel/IntroductiontoAI.git" target="_blank">GitHub</a>.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
